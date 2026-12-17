@@ -1,0 +1,198 @@
+﻿Need Rank 2025 (1 = highest need),NTA Code,Neighborhood,Borough,Need Score 2025 (1-10),Need Score 2024,Need Rank 2024,Supply Gap 2025 (lbs),Supply Status,Food Insecure %,Unemployment %,Vulnerable Population Score,Latitude (inside neighborhood),Longitude (inside neighborhood),ZIP Codes Seen (approx.),EPA-Listed Pantries and Soup Kitchens,"EPA-Listed, Accept Donations = Yes",EBT Retailers
+1,MN1201,Washington Heights (South),Manhattan,8.92,7.09,9,2673103,Shortfall,26.78%,14.18%,0.52,40.840401,-73.941672,10032 10033,2,1,74
+2,BX0901,Soundview-Bruckner-Bronx River,Bronx,8.78,7.69,3,2780544,Shortfall,24.61%,9.38%,0.62,40.829711,-73.873403,10472 10460 10473,2,0,82
+3,BK1101,Bensonhurst,Brooklyn,8.48,6.42,24,2856339,Shortfall,18.70%,7.25%,0.66,40.613299,-73.992702,11204 11214 11228 11219,2,0,123
+4,QN0301,Jackson Heights,Queens,8.37,7.07,10,2551351,Shortfall,17.64%,8.86%,0.65,40.756913,-73.887429,11372 11370 11369 11377,3,0,75
+5,BK0103,South Williamsburg,Brooklyn,8.03,6.4,26,2090951,Shortfall,27.58%,9.68%,0.60,40.703264,-73.956177,11211 11206 11249 11205,3,0,48
+6,BX0501,University Heights (South)-Morris Heights,Bronx,8.02,8.07,2,1967726,Shortfall,28.18%,11.67%,0.58,40.851983,-73.916231,10453 10452,1,0,55
+7,BK1302,Coney Island-Sea Gate,Brooklyn,8.02,6.61,19,1846332,Shortfall,25.94%,12.55%,0.62,40.576862,-73.99048,11224,3,2,43
+8,MN0301,Chinatown-Two Bridges,Manhattan,8.0,6.8,14,1799039,Shortfall,26.20%,10.84%,0.60,40.71317,-73.992997,10002 10013 10038,2,0,61
+9,BX0403,Mount Eden-Claremont (West),Bronx,7.95,7.21,6,1696697,Shortfall,27.78%,13.71%,0.60,40.839542,-73.915154,10452 10457 10456,2,0,70
+10,BX0601,West Farms,Bronx,7.9,7.12,8,954193,Shortfall,34.94%,18.09%,0.55,40.841787,-73.880583,10460,3,0,27
+11,QN0402,Corona,Queens,7.9,6.49,22,2024765,Shortfall,19.83%,7.01%,0.75,40.743405,-73.859508,11368,0,0,66
+12,BX1104,Allerton,Bronx,7.84,6.6,20,1583721,Shortfall,23.54%,10.68%,0.58,40.864476,-73.864612,10467 10469,0,0,45
+13,BK1001,Bay Ridge,Brooklyn,7.7,6.57,21,2207304,Shortfall,15.93%,6.68%,0.52,40.627407,-74.029502,11209 11220,2,0,75
+14,BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,7.64,6.23,38,1444845,Shortfall,22.53%,10.40%,0.59,40.876872,-73.901936,10463 10468,0,0,24
+15,MN1002,Harlem (North),Manhattan,7.57,6.26,35,1832379,Shortfall,24.06%,12.38%,0.47,40.821627,-73.939261,10039 10027 10030 10037,13,5,76
+16,QN0401,Elmhurst,Queens,7.51,6.35,28,2027996,Shortfall,15.70%,5.40%,0.71,40.738519,-73.876964,11373 11372 11368,3,2,70
+17,MN1101,East Harlem (South),Manhattan,7.49,6.8,15,1724241,Shortfall,25.33%,9.81%,0.48,40.79017,-73.945308,10029,4,0,67
+18,MN1202,Washington Heights (North),Manhattan,7.47,7.39,4,1478921,Shortfall,20.15%,11.97%,0.51,40.85867,-73.932825,10033 10040,1,0,71
+19,BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,7.47,7.28,5,1804792,Shortfall,15.53%,5.38%,0.58,40.588468,-73.943356,11235 11229,2,0,62
+20,BK1103,Gravesend (West),Brooklyn,7.37,6.03,51,1604464,Shortfall,19.40%,9.08%,0.63,40.598602,-73.984519,11223 11214,1,0,78
+21,BK1202,Borough Park,Brooklyn,7.35,5.95,58,2177846,Shortfall,22.77%,8.03%,0.64,40.633742,-73.99055,11219 11204 11218,1,0,106
+22,QN0101,Astoria (North)-Ditmars-Steinway,Queens,7.35,6.45,23,1638480,Shortfall,15.95%,7.45%,0.42,40.778205,-73.906656,11105 11102,0,0,30
+23,BK1201,Sunset Park (East)-Borough Park (West),Brooklyn,7.33,5.95,55,1197563,Shortfall,22.14%,9.41%,0.73,40.640685,-73.999182,11220 11219 11232 11218,0,0,48
+24,BK1501,Gravesend (East)-Homecrest,Brooklyn,7.27,5.95,57,1577148,Shortfall,18.32%,8.06%,0.59,40.600204,-73.965199,11223 11229 11235,0,0,74
+25,MN0902,Manhattanville-West Harlem,Manhattan,7.23,6.22,39,829257,Shortfall,26.32%,13.00%,0.46,40.817883,-73.954587,10031 10027,4,2,28
+26,MN0703,Upper West Side-Manhattan Valley,Manhattan,7.21,6.27,34,1413775,Shortfall,17.95%,7.49%,0.50,40.798905,-73.96768,10025,5,1,28
+27,BK0703,Sunset Park (Central),Brooklyn,7.19,5.51,95,1305477,Shortfall,21.66%,7.56%,0.76,40.642552,-74.007596,11220 11232,3,0,92
+28,MN0903,Hamilton Heights-Sugar Hill,Manhattan,7.18,5.8,68,1282814,Shortfall,21.91%,9.90%,0.49,40.827535,-73.947367,10031 10039 10032,4,1,52
+29,QN0707,Flushing-Willets Point,Queens,7.13,5.87,60,1500293,Shortfall,20.93%,7.75%,0.77,40.760092,-73.833512,11355 11354,1,1,79
+30,BX0502,Mount Hope,Bronx,7.12,6.73,16,922440,Shortfall,27.90%,14.45%,0.62,40.851007,-73.90376,10453 10457,2,1,71
+31,QN0704,Murray Hill-Broadway Flushing,Queens,7.12,6.07,49,1582986,Shortfall,15.71%,5.21%,0.67,40.769711,-73.808908,11354 11358 11355,1,0,16
+32,MN0701,Upper West Side-Lincoln Square,Manhattan,7.11,6.12,43,1606998,Shortfall,14.05%,6.13%,0.50,40.774595,-73.985015,10023 10019,6,3,17
+33,BX0802,Kingsbridge-Marble Hill,Bronx,7.1,6.17,40,1149186,Shortfall,24.96%,8.05%,0.55,40.881409,-73.905287,10463 10471,0,0,27
+34,BX0904,Parkchester,Bronx,7.07,6.12,44,1083639,Shortfall,21.21%,10.81%,0.55,40.837397,-73.85794,10462,1,0,36
+35,QN0502,Ridgewood,Queens,7.05,6.31,30,1531860,Shortfall,16.81%,7.09%,0.51,40.702624,-73.902412,11385 11379,3,0,88
+36,BX1101,Pelham Parkway-Van Nest,Bronx,7.04,6.24,37,1090395,Shortfall,20.67%,10.14%,0.52,40.848734,-73.865261,10462 10460,1,1,47
+37,BX1002,Throgs Neck-Schuylerville,Bronx,6.98,5.82,65,1379134,Shortfall,16.59%,7.46%,0.47,40.824661,-73.819204,10465 10461,0,0,31
+38,QN0103,Astoria (Central),Queens,6.97,5.86,61,1399351,Shortfall,16.07%,6.48%,0.40,40.764379,-73.922526,11106 11102 11103,0,0,45
+39,BX0503,Fordham Heights,Bronx,6.89,6.36,27,623158,Shortfall,28.65%,13.78%,0.66,40.85837,-73.89964,10468 10458 10453 10457,3,0,57
+40,QN0701,College Point,Queens,6.87,6.1,48,919370,Shortfall,14.83%,9.44%,0.66,40.781984,-73.837188,11356,0,0,25
+41,MN0303,East Village,Manhattan,6.85,5.31,114,1537744,Shortfall,20.68%,5.55%,0.36,40.72651,-73.9817,10009 10003,11,1,63
+42,BX0701,University Heights (North)-Fordham,Bronx,6.85,6.29,32,538925,Shortfall,27.95%,16.07%,0.62,40.864827,-73.90219,10468 10458 10453,1,0,48
+43,BK0104,East Williamsburg,Brooklyn,6.83,8.22,1,1224484,Shortfall,21.34%,7.40%,0.42,40.714461,-73.942336,11206 11211 11237 11222,3,0,58
+44,BK0101,Greenpoint,Brooklyn,6.81,5.65,82,1153882,Shortfall,15.74%,7.42%,0.36,40.728817,-73.948447,11222,2,0,33
+45,BX1003,Pelham Bay-Country Club-City Island,Bronx,6.81,5.56,91,1022815,Shortfall,17.73%,8.21%,0.54,40.841467,-73.820705,10461 10464,0,0,26
+46,BK1002,Dyker Heights,Brooklyn,6.8,5.7,74,1173133,Shortfall,17.61%,7.09%,0.61,40.624397,-74.009196,11219 11228 11220,0,0,44
+47,BX0902,Soundview-Clason Point,Bronx,6.75,5.69,77,600555,Shortfall,24.24%,13.09%,0.52,40.815676,-73.860366,10473,1,0,27
+48,SI0107,Mariner's Harbor-Arlington-Graniteville,Staten Island,6.75,5.53,94,785019,Shortfall,14.80%,8.35%,0.48,40.628818,-74.16485,10303 10314,2,1,24
+49,MN0801,Upper East Side-Lenox Hill-Roosevelt Island,Manhattan,6.74,5.17,123,1488621,Shortfall,13.22%,4.10%,0.53,40.766146,-73.957055,10021 10065 10044 10075 10022,4,0,24
+50,BX0702,Bedford Park,Bronx,6.72,7.19,7,685491,Shortfall,25.64%,13.55%,0.61,40.873304,-73.890666,10458 10468,1,0,58
+51,BX0803,Riverdale-Spuyten Duyvil,Bronx,6.72,6.65,18,1208993,Shortfall,12.22%,5.53%,0.58,40.895373,-73.907056,10471 10463,0,0,17
+52,QN0104,Astoria (East)-Woodside (North),Queens,6.71,5.77,70,1005085,Shortfall,17.00%,8.05%,0.50,40.760497,-73.910308,11103 11377 11101,3,0,33
+53,QN0501,Maspeth,Queens,6.67,5.85,62,1065961,Shortfall,14.80%,6.68%,0.56,40.723837,-73.910109,11378 11385,0,0,31
+54,QN0702,Whitestone-Beechhurst,Queens,6.66,5.56,90,808756,Shortfall,13.26%,8.71%,0.55,40.788304,-73.806927,11357,0,0,9
+55,QN1403,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,Queens,6.62,5.4,107,728457,Shortfall,13.64%,6.91%,0.51,40.576858,-73.848544,11694,0,0,14
+56,BX0402,Highbridge,Bronx,6.61,6.7,17,839987,Shortfall,25.85%,8.46%,0.52,40.836803,-73.927391,10452,4,0,40
+57,QN1003,Howard Beach-Lindenwood,Queens,6.57,5.51,96,778374,Shortfall,12.96%,8.32%,0.54,40.661441,-73.848905,11414,1,0,18
+58,BK1303,Brighton Beach,Brooklyn,6.56,5.39,108,960517,Shortfall,22.27%,5.10%,0.72,40.579112,-73.960601,11235,1,1,60
+59,BX1203,Wakefield-Woodlawn,Bronx,6.56,6.29,31,707055,Shortfall,16.59%,9.10%,0.54,40.898689,-73.856842,10466 10470,2,0,51
+60,MN0402,Hell's Kitchen,Manhattan,6.53,5.62,84,1230494,Shortfall,17.02%,5.37%,0.41,40.764029,-73.992059,10019 10036 10018,8,1,39
+61,MN0604,East Midtown-Turtle Bay,Manhattan,6.52,4.95,143,1000801,Shortfall,12.74%,5.92%,0.51,40.756413,-73.967401,10022 10017,4,0,18
+62,SI0302,Great Kills-Eltingville,Staten Island,6.52,5.02,135,1091231,Shortfall,10.42%,5.33%,0.45,40.549123,-74.15844,10308 10312 10306,0,0,19
+63,BK1403,Midwood,Brooklyn,6.46,5.68,78,1141028,Shortfall,17.83%,5.54%,0.60,40.621044,-73.954619,11230 11210,0,0,42
+64,QN1101,Auburndale,Queens,6.45,5.38,109,896800,Shortfall,12.17%,5.69%,0.60,40.75708,-73.785975,11358 11361,0,0,14
+65,SI0204,New Springville-Willowbrook-Bulls Head-Travis,Staten Island,6.41,6.1,46,1022020,Shortfall,12.01%,4.56%,0.48,40.602796,-74.156307,10314,0,0,14
+66,BK0401,Bushwick (West),Brooklyn,6.41,5.95,56,790970,Shortfall,19.60%,7.92%,0.39,40.7011,-73.926064,11237 11206 11221,5,3,70
+67,QN0804,Jamaica Estates-Holliswood,Queens,6.4,6.27,33,481473,Shortfall,13.52%,7.78%,0.58,40.720488,-73.775531,11432 11423,0,0,15
+68,BX0603,Belmont,Bronx,6.4,6.89,12,369931,Shortfall,30.58%,13.62%,0.57,40.857789,-73.887775,10458 10457 10460,5,1,77
+69,QN1102,Bayside,Queens,6.4,5.67,80,920642,Shortfall,12.25%,5.13%,0.54,40.761725,-73.768522,11361,0,0,13
+70,QN1302,Bellerose,Queens,6.35,5.57,89,680690,Shortfall,12.66%,7.09%,0.57,40.736453,-73.727963,11426 11427,0,0,14
+71,BK0701,Windsor Terrace-South Slope,Brooklyn,6.35,5.75,73,702411,Shortfall,13.74%,6.86%,0.45,40.656969,-73.979298,11215 11218,0,0,15
+72,BK1102,Bath Beach,Brooklyn,6.34,5.35,111,942381,Shortfall,16.30%,4.59%,0.61,40.603977,-74.010615,11214 11228,0,0,32
+73,QN1001,South Ozone Park,Queens,6.33,6.01,53,551136,Shortfall,14.03%,9.70%,0.55,40.677309,-73.820693,11419 11420 11417,3,1,82
+74,BX0101,Mott Haven-Port Morris,Bronx,6.33,6.9,11,611663,Shortfall,32.65%,14.43%,0.53,40.807449,-73.91706,10454 10455 10451,11,0,89
+75,BK0102,Williamsburg,Brooklyn,6.33,6.14,42,1011421,Shortfall,16.48%,6.94%,0.38,40.71535,-73.959938,11211 11249,3,0,57
+76,SI0202,New Dorp-Midland Beach,Staten Island,6.32,5.48,99,739393,Shortfall,12.13%,6.21%,0.54,40.57246,-74.11353,10306 10305,0,0,22
+77,BX1004,Co-op City,Bronx,6.3,5.35,110,779628,Shortfall,13.86%,6.48%,0.52,40.87253,-73.828761,10475,2,0,13
+78,QN0601,Rego Park,Queens,6.3,5.25,116,787642,Shortfall,15.73%,5.84%,0.60,40.723653,-73.864014,11374,2,0,25
+79,BK1502,Madison,Brooklyn,6.29,5.13,127,910007,Shortfall,16.34%,5.38%,0.59,40.606553,-73.948473,11229,0,0,56
+80,BK0702,Sunset Park (West),Brooklyn,6.28,6.82,13,808625,Shortfall,18.01%,5.47%,0.57,40.655055,-74.008746,11220 11232 11215,2,0,73
+81,BK1602,Brownsville,Brooklyn,6.26,6.42,25,478464,Shortfall,27.97%,13.96%,0.52,40.663802,-73.909728,11212,6,0,76
+82,SI0201,Grasmere-Arrochar-South Beach-Dongan Hills,Staten Island,6.24,5.48,101,782796,Shortfall,13.42%,5.73%,0.48,40.59352,-74.080271,10305 10304,1,0,30
+83,MN0603,Murray Hill-Kips Bay,Manhattan,6.24,5.5,98,1043268,Shortfall,12.13%,3.20%,0.40,40.743437,-73.977709,10016 10010 10017,2,1,25
+84,BX0302,Claremont Village-Claremont (East),Bronx,6.23,6.31,29,32153,Shortfall,33.36%,14.23%,0.50,40.836997,-73.903631,10456 10457,3,1,22
+85,MN0203,West Village,Manhattan,6.23,5.11,129,605981,Shortfall,13.57%,7.41%,0.37,40.735377,-74.004496,10014 10011,4,0,13
+86,QN0805,Jamaica Hills-Briarwood,Queens,6.22,5.84,64,294415,Shortfall,16.87%,9.81%,0.57,40.710755,-73.807296,11435 11432,0,0,20
+87,MN0202,Greenwich Village,Manhattan,6.21,5.25,117,519331,Shortfall,11.64%,5.74%,0.38,40.730823,-73.996006,10003 10011 10012,4,0,14
+88,MN0803,Upper East Side-Yorkville,Manhattan,6.21,5.16,125,1066125,Shortfall,13.12%,4.76%,0.46,40.777623,-73.948688,10128 10028 10075,3,0,20
+89,SI0301,Oakwood-Richmondtown,Staten Island,6.2,5.44,103,529758,Shortfall,12.84%,7.00%,0.51,40.56206,-74.119592,10306,0,0,6
+90,MN0302,Lower East Side,Manhattan,6.19,5.77,72,740167,Shortfall,20.96%,6.47%,0.47,40.716891,-73.981926,10002,6,1,38
+91,BX1103,Pelham Gardens,Bronx,6.12,5.8,67,349977,Shortfall,13.68%,7.07%,0.53,40.865871,-73.848034,10469,0,0,19
+92,QN0703,Bay Terrace-Clearview,Queens,6.12,5.09,131,617763,Shortfall,12.42%,5.32%,0.57,40.782315,-73.786869,11360 11357,0,0,4
+93,QN1401,Far Rockaway-Bayswater,Queens,6.12,5.84,63,486153,Shortfall,19.74%,9.93%,0.58,40.602522,-73.754249,11691,8,1,49
+94,QN0303,North Corona,Queens,6.1,5.41,106,563175,Shortfall,16.79%,4.37%,0.81,40.753634,-73.862323,11368 11372,5,1,51
+95,BX1102,Morris Park,Bronx,6.1,5.42,104,483337,Shortfall,16.86%,7.31%,0.52,40.850407,-73.853198,10461 10462,0,0,26
+96,QN0602,Forest Hills,Queens,6.08,4.75,162,1029709,Shortfall,13.17%,4.33%,0.55,40.723092,-73.848009,11375 11374,5,0,39
+97,BK0504,Spring Creek-Starrett City,Brooklyn,6.08,5.79,69,170506,Shortfall,24.42%,8.82%,0.55,40.64964,-73.883581,11239 11207,0,0,14
+98,SI0105,Westerleigh-Castleton Corners,Staten Island,6.07,5.54,93,637569,Shortfall,10.31%,4.84%,0.47,40.619415,-74.12862,10314 10302 10301 10310,3,0,27
+99,BX0903,Castle Hill-Unionport,Bronx,6.05,5.82,66,347938,Shortfall,21.53%,8.76%,0.55,40.823039,-73.847859,10472 10462 10473 10465,1,0,41
+100,SI0303,Arden Heights-Rossville,Staten Island,6.04,4.87,151,600175,Shortfall,8.97%,4.76%,0.46,40.553326,-74.19729,10309 10312,0,0,7
+101,MN0601,Stuyvesant Town-Peter Cooper Village,Manhattan,6.04,4.92,146,490267,Shortfall,14.67%,4.21%,0.47,40.731727,-73.977843,10009,0,0,2
+102,BK0203,Fort Greene,Brooklyn,6.04,5.7,75,321894,Shortfall,17.64%,7.74%,0.40,40.690659,-73.975544,11205 11217 11201,2,1,32
+103,QN1402,Rockaway Beach-Arverne-Edgemere,Queens,6.03,5.23,118,349017,Shortfall,21.03%,9.25%,0.54,40.592259,-73.787543,11693 11692 11691 11694,3,0,23
+104,BK0602,Park Slope,Brooklyn,6.03,5.58,87,738769,Shortfall,10.44%,4.84%,0.42,40.673061,-73.977659,11215 11217,2,0,35
+105,QN0706,Queensboro Hill,Queens,6.02,5.47,102,517137,Shortfall,14.79%,5.40%,0.75,40.744365,-73.824824,11355 11365,0,0,9
+106,BX1201,Williamsbridge-Olinville,Bronx,6.02,6.1,47,401561,Shortfall,20.26%,9.61%,0.56,40.882607,-73.860088,10467 10466 10469,10,1,71
+107,BX0703,Norwood,Bronx,6.0,5.68,79,330348,Shortfall,24.68%,9.13%,0.59,40.87686,-73.877758,10467,2,2,70
+108,SI0101,St. George-New Brighton,Staten Island,6.0,5.0,136,146217,Shortfall,20.18%,8.47%,0.49,40.642196,-74.086689,10301,2,0,27
+109,QN1104,Oakland Gardens-Hollis Hills,Queens,6.0,4.95,142,573885,Shortfall,10.57%,4.56%,0.56,40.7391,-73.753604,11364,0,0,5
+110,QN0705,East Flushing,Queens,5.99,5.21,120,442076,Shortfall,17.44%,7.09%,0.71,40.753697,-73.806601,11358 11355,1,0,16
+111,BK0301,Bedford-Stuyvesant (West),Brooklyn,5.98,5.56,92,871913,Shortfall,20.74%,7.71%,0.43,40.689113,-73.951105,11216 11205 11206 11238 11221,13,1,108
+112,MN0602,Gramercy,Manhattan,5.96,4.87,152,507842,Shortfall,12.41%,3.03%,0.35,40.737348,-73.983326,10003 10010 10016,2,0,20
+113,MN0702,Upper West Side (Central),Manhattan,5.96,5.5,97,1012559,Shortfall,12.67%,3.90%,0.51,40.787888,-73.975572,10024 10025,11,5,25
+114,QN0102,Old Astoria-Hallets Point,Queens,5.95,4.95,141,285731,Shortfall,19.98%,7.57%,0.49,40.77132,-73.930573,11102 11106,1,1,13
+115,QN1103,Douglaston-Little Neck,Queens,5.94,4.95,144,493759,Shortfall,10.68%,4.97%,0.54,40.762358,-73.7314,11362,0,0,9
+116,MN0901,Morningside Heights,Manhattan,5.93,5.87,59,183282,Shortfall,20.97%,9.38%,0.47,40.80957,-73.961815,10027 10025,7,3,16
+117,BK1401,Flatbush,Brooklyn,5.93,4.91,148,597003,Shortfall,15.16%,5.32%,0.49,40.642249,-73.959068,11226 11210,7,0,87
+118,MN0201,SoHo-Little Italy-Hudson Square,Manhattan,5.93,5.41,105,436692,Shortfall,14.18%,3.70%,0.40,40.722685,-73.999815,10013 10012,1,0,41
+119,QN0802,Pomonok-Electchester-Hillcrest,Queens,5.92,5.11,130,414222,Shortfall,16.00%,7.53%,0.52,40.727574,-73.802927,11366 11367 11365 11432,0,0,23
+120,QN0803,Fresh Meadows-Utopia,Queens,5.91,4.98,138,515718,Shortfall,12.04%,4.32%,0.57,40.7341,-73.78779,11365 11366,0,0,11
+121,MN1102,East Harlem (North),Manhattan,5.91,6.15,41,527500,Shortfall,26.68%,10.56%,0.47,40.805571,-73.938338,10035 10029 10037,13,3,84
+122,QN1301,Glen Oaks-Floral Park-New Hyde Park,Queens,5.9,5.59,86,552169,Shortfall,11.70%,3.87%,0.62,40.743347,-73.708966,11004,0,0,8
+123,SI0304,Annadale-Huguenot-Prince's Bay-Woodrow,Staten Island,5.88,4.96,140,620826,Shortfall,8.74%,3.50%,0.47,40.526342,-74.193674,10309 10312,1,0,6
+124,MN0401,Chelsea-Hudson Yards,Manhattan,5.87,4.92,147,723779,Shortfall,15.79%,5.60%,0.38,40.750139,-74.002075,10011 10001 10018 10036,8,1,46
+125,BK0901,Crown Heights (South),Brooklyn,5.86,4.85,155,420913,Shortfall,18.86%,9.18%,0.50,40.667269,-73.945105,11225 11213 11203,4,0,59
+126,QN0901,Kew Gardens,Queens,5.83,4.62,166,346124,Shortfall,13.84%,6.17%,0.50,40.708577,-73.829438,11415 11418,0,0,16
+127,MN0102,Tribeca-Civic Center,Manhattan,5.81,5.34,112,341240,Shortfall,9.67%,2.66%,0.40,40.717784,-74.006105,10007 10013,1,0,16
+128,SI0203,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,Staten Island,5.8,5.7,76,451452,Shortfall,12.58%,5.19%,0.56,40.58566,-74.126181,10314 10306,1,1,11
+129,BK0204,Clinton Hill,Brooklyn,5.77,5.77,71,35166,Shortfall,13.50%,7.50%,0.38,40.689406,-73.96511,11238 11205,2,0,18
+130,MN0501,Midtown South-Flatiron-Union Square,Manhattan,5.76,5.19,121,354582,Shortfall,14.70%,6.01%,0.35,40.743117,-73.988439,10001 10010 10016 10011,4,1,27
+131,QN0503,Glendale,Queens,5.76,5.16,124,433586,Shortfall,12.85%,5.08%,0.52,40.702669,-73.882011,11385,2,1,26
+132,BK1204,Mapleton-Midwood (West),Brooklyn,5.73,6.06,50,451456,Shortfall,16.87%,5.65%,0.61,40.618904,-73.974617,11230 11204,2,0,26
+133,BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,5.73,5.57,88,488191,Shortfall,15.41%,7.06%,0.44,40.678615,-74.000253,11231 11215 11217 11201,3,0,44
+134,BX0602,Tremont,Bronx,5.71,6.02,52,-113653,Supply meets or exceeds estimated need,28.96%,12.14%,0.53,40.846877,-73.891848,10457 10460,2,0,47
+135,BK0801,Prospect Heights,Brooklyn,5.69,4.93,145,159697,Shortfall,11.62%,4.58%,0.41,40.677182,-73.968267,11238 11217,2,0,15
+136,BX0201,Hunts Point,Bronx,5.67,5.32,113,-405519,Supply meets or exceeds estimated need,27.03%,11.83%,0.56,40.811773,-73.885439,10474 10459,4,0,24
+137,QN1307,Rosedale,Queens,5.65,4.86,154,78887,Shortfall,9.24%,7.16%,0.48,40.659434,-73.735197,11422,0,0,12
+138,QN0905,Woodhaven,Queens,5.64,4.77,158,-2163,Supply meets or exceeds estimated need,14.20%,7.44%,0.56,40.69184,-73.857243,11421,1,0,38
+139,BK0201,Brooklyn Heights,Brooklyn,5.64,4.69,164,322651,Shortfall,10.05%,4.07%,0.44,40.696125,-73.995347,11201,1,0,13
+140,MN0101,Financial District-Battery Park City,Manhattan,5.63,4.48,173,497711,Shortfall,11.08%,3.50%,0.34,40.709321,-74.009672,10038 10004 10006 10007 10282 10005,3,2,23
+141,BX0303,Crotona Park East,Bronx,5.63,6.11,45,-333493,Supply meets or exceeds estimated need,27.24%,13.09%,0.55,40.831293,-73.88978,10459 10460,3,1,42
+142,QN1306,Springfield Gardens (South)-Brookville,Queens,5.58,5.48,100,-151098,Supply meets or exceeds estimated need,9.59%,7.05%,0.46,40.656275,-73.756227,11434 11413 11422,1,0,10
+143,QN0302,East Elmhurst,Queens,5.56,5.59,85,-23285,Supply meets or exceeds estimated need,14.51%,5.97%,0.61,40.764165,-73.874116,11369 11368,1,1,23
+144,SI0103,Rosebank-Shore Acres-Park Hill,Staten Island,5.55,5.22,119,183229,Shortfall,14.15%,5.37%,0.50,40.61448,-74.073571,10305 10304,1,0,21
+145,SI0305,Tottenville-Charleston,Staten Island,5.54,4.72,163,259814,Shortfall,8.28%,1.58%,0.45,40.527442,-74.233264,10307 10309,1,0,12
+146,BX1202,Eastchester-Edenwald-Baychester,Bronx,5.54,6.24,36,-113911,Supply meets or exceeds estimated need,16.96%,9.83%,0.55,40.878164,-73.842586,10469 10466 10475,1,0,41
+147,QN0903,South Richmond Hill,Queens,5.54,4.77,159,-107421,Supply meets or exceeds estimated need,14.34%,6.54%,0.60,40.691092,-73.825684,11419,0,0,16
+148,BK1702,East Flatbush-Farragut,Brooklyn,5.53,4.77,160,-311008,Supply meets or exceeds estimated need,13.38%,9.66%,0.56,40.639522,-73.937097,11203 11226 11210,0,0,28
+149,MN0502,Midtown-Times Square,Manhattan,5.46,5.66,81,144715,Shortfall,15.79%,5.17%,0.48,40.757858,-73.981411,10019 10036 10018 10022 10001,4,0,25
+150,SI0104,West New Brighton-Silver Lake-Grymes Hill,Staten Island,5.45,4.88,149,16143,Shortfall,12.64%,5.08%,0.48,40.627281,-74.101967,10310 10301 10304,1,0,15
+151,QN0201,Long Island City-Hunters Point,Queens,5.44,5.14,126,-16549,Supply meets or exceeds estimated need,12.92%,4.70%,0.47,40.7466,-73.948756,11101,0,0,13
+152,QN1002,Ozone Park,Queens,5.38,5.29,115,-6307,Supply meets or exceeds estimated need,13.32%,5.95%,0.52,40.675179,-73.849372,11417 11416,0,0,24
+153,BK1203,Kensington,Brooklyn,5.35,4.76,161,179414,Shortfall,15.30%,5.01%,0.51,40.639983,-73.974473,11218,0,0,46
+154,QN0202,Sunnyside,Queens,5.34,5.18,122,-105499,Supply meets or exceeds estimated need,15.91%,6.44%,0.58,40.738058,-73.930758,11104 11377 11101,2,0,47
+155,BX1001,Westchester Square,Bronx,5.34,5.08,132,-89960,Supply meets or exceeds estimated need,21.31%,6.71%,0.57,40.839365,-73.846533,10461 10462,3,0,28
+156,BK1701,East Flatbush-Erasmus,Brooklyn,5.29,4.77,157,-258688,Supply meets or exceeds estimated need,15.51%,8.19%,0.48,40.647309,-73.950764,11226 11203,2,1,64
+157,BK0402,Bushwick (East),Brooklyn,5.23,5.07,133,-40370,Supply meets or exceeds estimated need,20.19%,7.88%,0.43,40.690332,-73.913086,11221 11207 11237,5,2,86
+158,MN1203,Inwood,Manhattan,5.23,4.58,168,-272014,Supply meets or exceeds estimated need,20.37%,8.26%,0.52,40.864486,-73.920659,10034 10040,4,2,43
+159,QN1203,Baisley Park,Queens,5.19,4.98,137,-495528,Supply meets or exceeds estimated need,12.33%,9.05%,0.51,40.67868,-73.791387,11434 11436 11435,7,4,32
+160,BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,5.15,4.86,153,-238490,Supply meets or exceeds estimated need,16.04%,6.90%,0.47,40.659356,-73.948375,11225 11203 11226,2,0,34
+161,BX0401,Concourse-Concourse Village,Bronx,5.13,5.98,54,-102143,Supply meets or exceeds estimated need,26.29%,10.54%,0.57,40.825448,-73.924338,10456 10451 10452,6,1,94
+162,BK0503,East New York-New Lots,Brooklyn,5.11,5.63,83,-506273,Supply meets or exceeds estimated need,20.46%,11.66%,0.51,40.658884,-73.885592,11207 11208,3,1,56
+163,BK0802,Crown Heights (North),Brooklyn,5.08,5.06,134,-23547,Supply meets or exceeds estimated need,18.85%,8.65%,0.42,40.673403,-73.941383,11213 11216 11238 11233,9,0,87
+164,QN0801,Kew Gardens Hills,Queens,5.07,4.32,178,-175960,Supply meets or exceeds estimated need,13.90%,6.16%,0.53,40.727725,-73.822587,11367,2,2,15
+165,QN1206,Hollis,Queens,5.06,4.02,180,-701491,Supply meets or exceeds estimated need,13.64%,9.15%,0.53,40.712,-73.764376,11423 11412,2,0,21
+166,BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,5.03,4.56,170,-105867,Supply meets or exceeds estimated need,15.69%,5.63%,0.41,40.694252,-73.98519,11201 11217,3,0,44
+167,BX0202,Longwood,Bronx,4.95,4.61,167,-797195,Supply meets or exceeds estimated need,29.78%,14.72%,0.55,40.819,-73.898336,10459 10455,6,1,69
+168,SI0106,Port Richmond,Staten Island,4.95,4.54,171,-720809,Supply meets or exceeds estimated need,17.95%,8.76%,0.52,40.633036,-74.131611,10302 10310,5,1,35
+169,QN1204,Springfield Gardens (North)-Rochdale Village,Queens,4.85,4.47,174,-731641,Supply meets or exceeds estimated need,13.37%,8.38%,0.49,40.675217,-73.773737,11434,2,0,16
+170,BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,4.83,4.88,150,-200354,Supply meets or exceeds estimated need,9.83%,3.86%,0.54,40.617811,-73.907997,11234,0,0,26
+171,QN0504,Middle Village,Queens,4.8,3.96,183,-261755,Supply meets or exceeds estimated need,12.30%,4.25%,0.55,40.718641,-73.879926,11379 11374,0,0,15
+172,QN0904,Ozone Park (North),Queens,4.79,4.96,139,-500408,Supply meets or exceeds estimated need,16.15%,6.95%,0.55,40.685294,-73.847524,11416 11417,2,0,23
+173,MN0802,Upper East Side-Carnegie Hill,Manhattan,4.77,5.13,128,-267239,Supply meets or exceeds estimated need,9.99%,4.54%,0.57,40.774687,-73.961204,10128 10065 10028 10021,3,0,18
+174,BK1704,East Flatbush-Remsen Village,Brooklyn,4.73,4.81,156,-979115,Supply meets or exceeds estimated need,18.82%,11.83%,0.54,40.655538,-73.917728,11212 11236,4,3,50
+175,QN0203,Woodside,Queens,4.73,4.0,181,-363136,Supply meets or exceeds estimated need,13.52%,4.57%,0.71,40.743672,-73.902169,11377,2,1,42
+176,MN1001,Harlem (South),Manhattan,4.71,3.81,186,-605451,Supply meets or exceeds estimated need,17.86%,8.05%,0.41,40.804152,-73.952118,10026 10027,9,1,47
+177,BK1703,East Flatbush-Rugby,Brooklyn,4.51,4.32,177,-985287,Supply meets or exceeds estimated need,14.25%,8.64%,0.54,40.65172,-73.931319,11203,8,1,49
+178,BX0102,Melrose,Bronx,4.48,4.38,176,-1183934,Supply meets or exceeds estimated need,30.77%,15.21%,0.51,40.818259,-73.913585,10455 10451 10459 10456,13,2,85
+179,QN1304,Cambria Heights,Queens,4.44,3.91,185,-795602,Supply meets or exceeds estimated need,6.72%,5.46%,0.54,40.693316,-73.73555,11411,2,1,9
+180,BK1301,Gravesend (South),Brooklyn,4.34,4.48,172,-852285,Supply meets or exceeds estimated need,19.39%,7.78%,0.61,40.588679,-73.977283,11223 11235 11214,2,1,11
+181,BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,4.32,4.69,165,-704874,Supply meets or exceeds estimated need,16.52%,6.24%,0.57,40.638393,-73.963667,11230 11226 11218,0,0,56
+182,QN1303,Queens Village,Queens,4.06,3.74,187,-1364241,Supply meets or exceeds estimated need,12.02%,9.41%,0.54,40.715504,-73.74174,11428 11429 11427,2,0,46
+183,QN1305,Laurelton,Queens,3.82,3.47,189,-1208881,Supply meets or exceeds estimated need,5.81%,4.76%,0.48,40.676171,-73.744473,11413 11422,1,0,21
+184,BK0501,Cypress Hills,Brooklyn,3.57,4.24,179,-1502252,Supply meets or exceeds estimated need,17.01%,6.75%,0.55,40.68342,-73.876347,11208 11207,2,2,69
+185,BX0301,Morrisania,Bronx,3.43,4.0,182,-2098857,Supply meets or exceeds estimated need,29.98%,15.40%,0.51,40.827988,-73.904421,10456 10451 10459,4,0,54
+186,SI0102,Tompkinsville-Stapleton-Clifton-Fox Hills,Staten Island,3.18,3.33,190,-1823011,Supply meets or exceeds estimated need,19.32%,5.10%,0.51,40.625805,-74.07976,10304 10301,10,2,29
+187,QN1202,South Jamaica,Queens,2.93,3.2,192,-2561516,Supply meets or exceeds estimated need,16.03%,13.48%,0.55,40.694155,-73.79188,11433 11435 11434,9,0,44
+188,BK0502,East New York (North),Brooklyn,2.91,4.38,175,-2063224,Supply meets or exceeds estimated need,20.75%,8.61%,0.53,40.672914,-73.8888,11207 11208,6,0,39
+189,BK1601,Ocean Hill,Brooklyn,2.64,3.54,188,-2283447,Supply meets or exceeds estimated need,20.09%,8.32%,0.46,40.677408,-73.911369,11233 11212,3,1,41
+190,QN1205,St. Albans,Queens,2.64,2.35,194,-2169556,Supply meets or exceeds estimated need,7.84%,4.43%,0.50,40.692223,-73.762589,11412 11434 11413,4,0,30
+191,BK0505,East New York-City Line,Brooklyn,2.45,4.57,169,-2231394,Supply meets or exceeds estimated need,18.01%,6.34%,0.52,40.669069,-73.865283,11208,0,0,47
+192,BK1801,Flatlands,Brooklyn,2.34,2.49,193,-2330039,Supply meets or exceeds estimated need,12.64%,7.93%,0.52,40.627389,-73.932543,11234 11210 11236,1,0,48
+193,QN0902,Richmond Hill,Queens,2.34,1.67,197,-2328995,Supply meets or exceeds estimated need,14.32%,6.03%,0.57,40.696686,-73.832156,11418,3,0,38
+194,QN1201,Jamaica,Queens,2.11,3.93,184,-2931909,Supply meets or exceeds estimated need,20.44%,10.17%,0.63,40.702594,-73.801039,11432 11435 11433 11423,7,0,103
+195,BK0302,Bedford-Stuyvesant (East),Brooklyn,1.88,3.3,191,-2502671,Supply meets or exceeds estimated need,19.31%,8.64%,0.42,40.688785,-73.93145,11221 11233 11206 11213 11216 10065,9,2,96
+196,BK1803,Canarsie,Brooklyn,1.79,1.93,196,-3437225,Supply meets or exceeds estimated need,12.20%,7.55%,0.52,40.640196,-73.900349,11236,1,0,61
+197,QN0105,Queensbridge-Ravenswood-Dutch Kills,Queens,1.79,2.25,195,-3272725,Supply meets or exceeds estimated need,21.01%,8.47%,0.51,40.760025,-73.938634,11101 11106,1,1,28

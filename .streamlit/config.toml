@@ -1,0 +1,15 @@
+[theme]
+primaryColor = "#14633f"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eef4f0"
+textColor = "#17231d"
+borderColor = "#cfdbd3"
+baseRadius = "10px"
+font = "'Instrument Sans':https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "'Bricolage Grotesque':https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&display=swap, sans-serif"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
